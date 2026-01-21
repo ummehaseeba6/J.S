@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=, initial-scale=1.0">
+    <title>j.s</title>
+</head>
+<body>
+    <script>
+const arrr=["apple","banana", "mango"];
+console.log(arrr[2]);
+let numbers=["1","2","3","4"];
+numbers.push("5")
+numbers.shift()
+console.log(numbers);
+const colors=["red","green","blue"];
+let len=colors.length
+for(let i=0;i<len;i++){
+    colors[i]=colors[i].toUpperCase();
+}
+console.log(colors)
+
+function numArray (numbers){
+let sum=0;
+for (let i=0; i < numbers.length; i++){
+    sum+= numbers[i];
+}
+return sum;
+}
+console.log (numArray ([1,2,3,4]));
+
+const number =[1,2,3,4,5,6];
+const EvenNumbers = number.filter(number => number %  2 === 0);
+console.log(EvenNumbers);
+
+function LargestNumber(arrr){
+let Largest =arrr[0];
+for(let i =[1]; i < arrr.length; i++){
+    if (arrr[i] >Largest){
+        Largest=arrr[i];
+    }
+}
+return Largest;
+}
+console.log (LargestNumber([5,10,3,8]));
+
+let a=[1,2];
+let b=[3,4];
+const combined = a.concat(b);
+console.log (combined);
+
+function atmMachine (balance,withdrawAmount){
+if(withdrawAmount <=0){
+    return "Invalid Amount";
+}
+
+if(withdrawAmount> balance){
+    return "Insufficient Balance";
+}
+
+if(withdrawAmount %100!==0){ 
+    return "Enter amount in multiples of 100";
+}
+
+return balance-withdrawAmount;
+}
+console.log (atmMachine(5000,1200));
+console.log (atmMachine(4000,-500));
+console.log(atmMachine(3000,5000));
+console.log(atmMachine(6000,1250));
+
+    </script>
+</body>
+</html>
